@@ -18,6 +18,8 @@
 
 執行 python3 resource_service.py --refresh 後，檢查 error、日期與場次內容，再提交 resources.json 與 snapshot.js。官方擷取失敗時保留原成功日期。補充活動放在 data/additional-activities.json，人工核對日期不可當作自動抓取日期。
 
-網站在 GitHub Pages 讀取同目錄的 data/resources.json，本機服務則讀取 /api/resources。這次未設定自動排程。
+網站在 GitHub Pages 讀取同目錄的 data/resources.json，本機服務則讀取 /api/resources。已設定每月 5 日上午 9 點重新核對網站與下載包。
 
-手冊、簡報與完整 ZIP 維持 10 月教學版，下載處已標示，時效資訊請看網站。
+手冊 PDF、十二頁介紹簡報與離線網站已同步為十二月版，透過 GitHub Release v2026.12 提供完整 ZIP。ZIP 中的網站檔案核對.json 記錄每個離線網站檔案的 SHA-256，可核對是否與發布版本一致。
+
+每月更新時，須一併更新 PDF、簡報及講稿中的政策期限，重新輸出播放圖片，打包網站後檢查檔案雜湊。發布當月 Release 並更新 manual.html 下載連結，再確認 GitHub Pages 部署完成。
